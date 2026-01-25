@@ -1,0 +1,17 @@
+{
+  "name": "chunked-encoding",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Learning chunked encoding over TCP",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "client": "node src/client.js"
+  },
+  "keywords": ["chunked-encoding", "tcp", "streaming"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
