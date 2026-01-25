@@ -21,15 +21,15 @@ Hello\r\n
 
 ## Flow
 
-Consumer requests data
-↓
-Readable stream calls \_read()
-↓
-You implement \_read() to provide data
-↓
-You call this.push(token) to add to buffer
-↓
-Stream makes data available to consumer
+Consumer requests data  
+↓  
+Readable stream calls `_read()`  
+↓  
+Implement `_read()` to provide data  
+↓  
+Call `this.push(token)` to add to buffer  
+↓  
+Stream makes data available to the consumer
 
 ## Project Structure
 
